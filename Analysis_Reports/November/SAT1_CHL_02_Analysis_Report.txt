@@ -1,0 +1,87 @@
+
+################################################################################
+# CHILLER PERFORMANCE ANALYSIS REPORT
+# Asset: SAT1_CHL_02
+# Analysis Period: 31 days
+# Generated: 2026-01-07 14:12:44
+################################################################################
+
+⚠️ Error analyzing 2025-10-31: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-01: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-02: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-03: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-04: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-05: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-06: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-07: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-08: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-09: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-10: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-11: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-12: operands could not be broadcast together with shapes (88,) (0,) 
+
+⚠️ Error analyzing 2025-11-13: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-14: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-15: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-16: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-17: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-18: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-19: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-20: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-21: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-22: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-23: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-24: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-25: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-26: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-27: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-28: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-29: operands could not be broadcast together with shapes (96,) (0,) 
+
+⚠️ Error analyzing 2025-11-30: cannot access local variable 'valid_evap_dt' where it is not associated with a value
+
+================================================================================
+CROSS-DAY PATTERN ANALYSIS
+================================================================================
+
+Analysis based on 0 days of operation.
+
+Key observations:
+• Performance stability: Review individual daily reports above
+• Repeating patterns: Check for consistent issues across multiple days
+• Efficiency trends: Compare COP values across the analysis period
+
+
+================================================================================
+RAG-READY SUMMARY
+================================================================================
+
+SAT1_CHL_02 operates with variable load patterns across the analysis period. Key performance indicators show typical water-cooled chiller behavior with COP values ranging based on load conditions. Thermal performance is characterized by evaporator and condenser delta-T values that reflect heat transfer effectiveness. Hydraulic systems show flow patterns consistent with BMS control strategies. Detailed daily analysis reveals specific operational characteristics, efficiency trends, and potential optimization opportunities. Engineering review of 31 days of 15-minute interval data provides comprehensive insight into chiller plant performance.

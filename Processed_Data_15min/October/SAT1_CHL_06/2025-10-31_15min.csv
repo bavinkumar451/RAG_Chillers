@@ -1,0 +1,8 @@
+timestamp,asset_code,tag_name,tag_value,threshold_status
+2025-10-31 00:00:00+00:00,SAT1_CHL_06,Condenser Water Outlet Temperature,19.833332,0
+2025-10-31 00:00:00+00:00,SAT1_CHL_06,Condenser Water Inlet Temperature,17.777779,0
+2025-10-31 00:00:00+00:00,SAT1_CHL_06,Coefficient Of Performance,13.485599,0
+2025-10-31 00:00:00+00:00,SAT1_CHL_06,Chilled Water Flow,102.230995,0
+2025-10-31 00:00:00+00:00,SAT1_CHL_06,Condenser Water Flow,195.94409,0
+2025-10-31 00:00:00+00:00,SAT1_CHL_06,Active Power,1618.2717,0
+2025-10-31 00:00:00+00:00,SAT1_CHL_06,Evaporator Water Outlet Temperature,5.444444,0

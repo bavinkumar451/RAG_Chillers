@@ -1,0 +1,7 @@
+timestamp,asset_code,tag_name,tag_value,threshold_status
+2025-11-30 00:00:00+00:00,SAT1_CHL_1B,Condenser Water Flow,103.40643,0
+2025-11-30 00:00:00+00:00,SAT1_CHL_1B,Chilled Water Flow,64.80538,0
+2025-11-30 00:00:00+00:00,SAT1_CHL_1B,Evaporator Water Outlet Temperature,5.944445,0
+2025-11-30 00:00:00+00:00,SAT1_CHL_1B,Condenser Water Outlet Temperature,20.88889,0
+2025-11-30 00:00:00+00:00,SAT1_CHL_1B,Cooling output,1108.8079,0
+2025-11-30 00:00:00+00:00,SAT1_CHL_1B,Condenser Water Inlet Temperature,17.833332,0

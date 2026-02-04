@@ -1,0 +1,4 @@
+timestamp,asset_code,tag_name,tag_value,threshold_status
+2025-11-30 00:00:00+00:00,SAT1_CHL_03,Cooling output,0.0,0
+2025-11-30 00:00:00+00:00,SAT1_CHL_03,Chilled Water Flow,0.11041731,0
+2025-11-30 00:00:00+00:00,SAT1_CHL_03,Coefficient Of Performance,0.0,0

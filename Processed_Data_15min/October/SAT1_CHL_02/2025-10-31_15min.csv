@@ -1,0 +1,4 @@
+timestamp,asset_code,tag_name,tag_value,threshold_status
+2025-10-31 00:00:00+00:00,SAT1_CHL_02,Average Current,0.0,0
+2025-10-31 00:00:00+00:00,SAT1_CHL_02,Coefficient Of Performance,0.0,0
+2025-10-31 00:00:00+00:00,SAT1_CHL_02,Chilled Water Flow,0.44295552,0

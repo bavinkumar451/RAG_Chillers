@@ -1,0 +1,769 @@
+timestamp,asset_code,tag_name,tag_value,threshold_status
+2025-11-29 00:00:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.38775,0
+2025-11-29 00:15:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.49885,0
+2025-11-29 00:30:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.49885,0
+2025-11-29 00:45:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.60995,0
+2025-11-29 01:00:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.554399,0
+2025-11-29 01:15:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.6655,0
+2025-11-29 01:30:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.7766,0
+2025-11-29 01:45:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.7766,0
+2025-11-29 02:00:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.8877,0
+2025-11-29 02:15:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.8877,0
+2025-11-29 02:30:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.998798,0
+2025-11-29 02:45:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.998798,0
+2025-11-29 03:00:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.49885,0
+2025-11-29 03:15:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.2766485,0
+2025-11-29 03:30:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.05445,0
+2025-11-29 03:45:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,10.721149,0
+2025-11-29 04:00:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,10.38785,0
+2025-11-29 04:15:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,10.27675,0
+2025-11-29 04:30:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,10.49895,0
+2025-11-29 04:45:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.49885,0
+2025-11-29 05:00:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.276548,0
+2025-11-29 05:15:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,13.5542,0
+2025-11-29 05:30:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,13.887499,0
+2025-11-29 05:45:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,14.2207985,0
+2025-11-29 06:00:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.832048,0
+2025-11-29 06:15:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.109899,0
+2025-11-29 06:30:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.6655,0
+2025-11-29 06:45:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.05445,0
+2025-11-29 07:00:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.16545,0
+2025-11-29 07:15:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.05435,0
+2025-11-29 07:30:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.832149,0
+2025-11-29 07:45:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.7766,0
+2025-11-29 08:00:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.109899,0
+2025-11-29 08:15:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.221,0
+2025-11-29 08:30:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.221,0
+2025-11-29 08:45:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.387649,0
+2025-11-29 09:00:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.05435,0
+2025-11-29 09:15:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.8877,0
+2025-11-29 09:30:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.8877,0
+2025-11-29 09:45:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.8877,0
+2025-11-29 10:00:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.943149,0
+2025-11-29 10:15:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.16545,0
+2025-11-29 10:30:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,13.16535,0
+2025-11-29 10:45:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,13.27645,0
+2025-11-29 11:00:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,13.220899,0
+2025-11-29 11:15:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,13.16535,0
+2025-11-29 11:30:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,13.5542,0
+2025-11-29 11:45:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,13.665298,0
+2025-11-29 12:00:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.72095,0
+2025-11-29 12:15:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,13.05425,0
+2025-11-29 12:30:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.943149,0
+2025-11-29 12:45:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.72095,0
+2025-11-29 13:00:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,13.665298,0
+2025-11-29 13:15:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,14.054149,0
+2025-11-29 13:30:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,14.165249,0
+2025-11-29 13:45:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,14.27635,0
+2025-11-29 14:00:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,14.38745,0
+2025-11-29 14:15:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,14.38745,0
+2025-11-29 14:30:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,14.165249,0
+2025-11-29 14:45:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,13.9430485,0
+2025-11-29 15:00:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,14.054149,0
+2025-11-29 15:15:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,13.9430485,0
+2025-11-29 15:30:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,14.165249,0
+2025-11-29 15:45:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,14.165249,0
+2025-11-29 16:00:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,13.72085,0
+2025-11-29 16:15:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,13.109798,0
+2025-11-29 16:30:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.4432,0
+2025-11-29 16:45:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.221,0
+2025-11-29 17:00:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.998798,0
+2025-11-29 17:15:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.109899,0
+2025-11-29 17:30:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.109899,0
+2025-11-29 17:45:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.221,0
+2025-11-29 18:00:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.221,0
+2025-11-29 18:15:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.109899,0
+2025-11-29 18:30:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.05435,0
+2025-11-29 18:45:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.16545,0
+2025-11-29 19:00:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.276548,0
+2025-11-29 19:15:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.16545,0
+2025-11-29 19:30:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,12.05435,0
+2025-11-29 19:45:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.94325,0
+2025-11-29 20:00:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.94325,0
+2025-11-29 20:15:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.832149,0
+2025-11-29 20:30:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.94325,0
+2025-11-29 20:45:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.832149,0
+2025-11-29 21:00:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.49885,0
+2025-11-29 21:15:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.2766485,0
+2025-11-29 21:30:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.721048,0
+2025-11-29 21:45:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.60995,0
+2025-11-29 22:00:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.38775,0
+2025-11-29 22:15:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,10.6656,0
+2025-11-29 22:30:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.3322,0
+2025-11-29 22:45:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.443298,0
+2025-11-29 23:00:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.3322,0
+2025-11-29 23:15:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.3322,0
+2025-11-29 23:30:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.554399,0
+2025-11-29 23:45:00+00:00,SAT1_CHL_04,Evaporator Water Inlet Temperature,11.554399,0
+2025-11-29 00:00:00+00:00,SAT1_CHL_04,Chilled Water Flow,-0.10533446,0
+2025-11-29 00:15:00+00:00,SAT1_CHL_04,Chilled Water Flow,-0.10533446,0
+2025-11-29 00:30:00+00:00,SAT1_CHL_04,Chilled Water Flow,-0.10533446,0
+2025-11-29 00:45:00+00:00,SAT1_CHL_04,Chilled Water Flow,-0.10533446,0
+2025-11-29 01:00:00+00:00,SAT1_CHL_04,Chilled Water Flow,-0.10533446,0
+2025-11-29 01:15:00+00:00,SAT1_CHL_04,Chilled Water Flow,-0.10533446,0
+2025-11-29 01:30:00+00:00,SAT1_CHL_04,Chilled Water Flow,-0.10533446,0
+2025-11-29 01:45:00+00:00,SAT1_CHL_04,Chilled Water Flow,-0.10533446,0
+2025-11-29 02:00:00+00:00,SAT1_CHL_04,Chilled Water Flow,-0.10533446,0
+2025-11-29 02:15:00+00:00,SAT1_CHL_04,Chilled Water Flow,-0.10533446,0
+2025-11-29 02:30:00+00:00,SAT1_CHL_04,Chilled Water Flow,-0.10533446,0
+2025-11-29 02:45:00+00:00,SAT1_CHL_04,Chilled Water Flow,-0.10533446,0
+2025-11-29 03:00:00+00:00,SAT1_CHL_04,Chilled Water Flow,-0.10533446,0
+2025-11-29 03:15:00+00:00,SAT1_CHL_04,Chilled Water Flow,-0.10533446,0
+2025-11-29 03:30:00+00:00,SAT1_CHL_04,Chilled Water Flow,-0.10533446,0
+2025-11-29 03:45:00+00:00,SAT1_CHL_04,Chilled Water Flow,-0.10533446,0
+2025-11-29 04:00:00+00:00,SAT1_CHL_04,Chilled Water Flow,1.09719827,0
+2025-11-29 04:15:00+00:00,SAT1_CHL_04,Chilled Water Flow,6.895486000000001,0
+2025-11-29 04:30:00+00:00,SAT1_CHL_04,Chilled Water Flow,7.975433,0
+2025-11-29 04:45:00+00:00,SAT1_CHL_04,Chilled Water Flow,15.323299999999998,0
+2025-11-29 05:00:00+00:00,SAT1_CHL_04,Chilled Water Flow,17.5742485,0
+2025-11-29 05:15:00+00:00,SAT1_CHL_04,Chilled Water Flow,14.36106,0
+2025-11-29 05:30:00+00:00,SAT1_CHL_04,Chilled Water Flow,60.265485000000005,0
+2025-11-29 05:45:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.16991,0
+2025-11-29 06:00:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.16991,0
+2025-11-29 06:15:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.16991,0
+2025-11-29 06:30:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.16991,0
+2025-11-29 06:45:00+00:00,SAT1_CHL_04,Chilled Water Flow,108.275246,0
+2025-11-29 07:00:00+00:00,SAT1_CHL_04,Chilled Water Flow,108.275246,0
+2025-11-29 07:15:00+00:00,SAT1_CHL_04,Chilled Water Flow,108.275246,0
+2025-11-29 07:30:00+00:00,SAT1_CHL_04,Chilled Water Flow,108.275246,0
+2025-11-29 07:45:00+00:00,SAT1_CHL_04,Chilled Water Flow,108.275246,0
+2025-11-29 08:00:00+00:00,SAT1_CHL_04,Chilled Water Flow,108.275246,0
+2025-11-29 08:15:00+00:00,SAT1_CHL_04,Chilled Water Flow,108.275246,0
+2025-11-29 08:30:00+00:00,SAT1_CHL_04,Chilled Water Flow,108.275246,0
+2025-11-29 08:45:00+00:00,SAT1_CHL_04,Chilled Water Flow,108.275246,0
+2025-11-29 09:00:00+00:00,SAT1_CHL_04,Chilled Water Flow,108.275246,0
+2025-11-29 09:15:00+00:00,SAT1_CHL_04,Chilled Water Flow,108.275246,0
+2025-11-29 09:30:00+00:00,SAT1_CHL_04,Chilled Water Flow,108.275246,0
+2025-11-29 09:45:00+00:00,SAT1_CHL_04,Chilled Water Flow,108.275246,0
+2025-11-29 10:00:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.67451799999999,0
+2025-11-29 10:15:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 10:30:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 10:45:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 11:00:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 11:15:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 11:30:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 11:45:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 12:00:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 12:15:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 12:30:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 12:45:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 13:00:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 13:15:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 13:30:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 13:45:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 14:00:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 14:15:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 14:30:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 14:45:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 15:00:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 15:15:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 15:30:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 15:45:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 16:00:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 16:15:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 16:30:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 16:45:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 17:00:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 17:15:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 17:30:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 17:45:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 18:00:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 18:15:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 18:30:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 18:45:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 19:00:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 19:15:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 19:30:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 19:45:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 20:00:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 20:15:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 20:30:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 20:45:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 21:00:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 21:15:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 21:30:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 21:45:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 22:00:00+00:00,SAT1_CHL_04,Chilled Water Flow,106.93581,0
+2025-11-29 22:15:00+00:00,SAT1_CHL_04,Chilled Water Flow,-0.040411405,0
+2025-11-29 22:30:00+00:00,SAT1_CHL_04,Chilled Water Flow,-0.040411405,0
+2025-11-29 22:45:00+00:00,SAT1_CHL_04,Chilled Water Flow,-0.040411405,0
+2025-11-29 23:00:00+00:00,SAT1_CHL_04,Chilled Water Flow,-0.040411405,0
+2025-11-29 23:15:00+00:00,SAT1_CHL_04,Chilled Water Flow,-0.040411405,0
+2025-11-29 23:30:00+00:00,SAT1_CHL_04,Chilled Water Flow,-0.040411405,0
+2025-11-29 23:45:00+00:00,SAT1_CHL_04,Chilled Water Flow,-0.040411405,0
+2025-11-29 00:00:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,22.997700000000002,0
+2025-11-29 00:15:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,23.164347,0
+2025-11-29 00:30:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,23.2198985,0
+2025-11-29 00:45:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,23.27545,0
+2025-11-29 01:00:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,23.386547,0
+2025-11-29 01:15:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,23.49765,0
+2025-11-29 01:30:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,23.49765,0
+2025-11-29 01:45:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,23.60875,0
+2025-11-29 02:00:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,22.3311,0
+2025-11-29 02:15:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,20.72015,0
+2025-11-29 02:30:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,20.8867985,0
+2025-11-29 02:45:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,21.05345,0
+2025-11-29 03:00:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,21.108999500000003,0
+2025-11-29 03:15:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,21.164549,0
+2025-11-29 03:30:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,21.27565,0
+2025-11-29 03:45:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,21.38675,0
+2025-11-29 04:00:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,21.4422985,0
+2025-11-29 04:15:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,21.497847,0
+2025-11-29 04:30:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,21.60895,0
+2025-11-29 04:45:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,21.720049,0
+2025-11-29 05:00:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,21.7755995,0
+2025-11-29 05:15:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,21.83115,0
+2025-11-29 05:30:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,22.0811235,0
+2025-11-29 05:45:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.774998,0
+2025-11-29 06:00:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.552796999999998,0
+2025-11-29 06:15:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,26.941748,0
+2025-11-29 06:30:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,26.663998499999998,0
+2025-11-29 06:45:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,26.164047,0
+2025-11-29 07:00:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.3861485,0
+2025-11-29 07:15:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.219498,0
+2025-11-29 07:30:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,26.9417485,0
+2025-11-29 07:45:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,26.941748,0
+2025-11-29 08:00:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.2194985,0
+2025-11-29 08:15:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.275047,0
+2025-11-29 08:30:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.3305985,0
+2025-11-29 08:45:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.38615,0
+2025-11-29 09:00:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,26.886200000000002,0
+2025-11-29 09:15:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.052847,0
+2025-11-29 09:30:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.052847,0
+2025-11-29 09:45:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.275047,0
+2025-11-29 10:00:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.3583735,0
+2025-11-29 10:15:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.38615,0
+2025-11-29 10:30:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.830547,0
+2025-11-29 10:45:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.830547,0
+2025-11-29 11:00:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.7749985,0
+2025-11-29 11:15:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,28.052748,0
+2025-11-29 11:30:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,28.5804735,0
+2025-11-29 11:45:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,29.05265,0
+2025-11-29 12:00:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,30.024772499999997,0
+2025-11-29 12:15:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,30.663597,0
+2025-11-29 12:30:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,30.885797500000002,0
+2025-11-29 12:45:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,30.49695,0
+2025-11-29 13:00:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,29.3303985,0
+2025-11-29 13:15:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,29.774797,0
+2025-11-29 13:30:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,29.830349,0
+2025-11-29 13:45:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,29.774797,0
+2025-11-29 14:00:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,29.9969985,0
+2025-11-29 14:15:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,30.108097,0
+2025-11-29 14:30:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,30.2192,0
+2025-11-29 14:45:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,30.108097,0
+2025-11-29 15:00:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,29.7470225,0
+2025-11-29 15:15:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,29.6637,0
+2025-11-29 15:30:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,29.4414985,0
+2025-11-29 15:45:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,28.719347,0
+2025-11-29 16:00:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,28.2193985,0
+2025-11-29 16:15:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.6639,0
+2025-11-29 16:30:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.6083485,0
+2025-11-29 16:45:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.052847,0
+2025-11-29 17:00:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,26.997297500000002,0
+2025-11-29 17:15:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,26.719547,0
+2025-11-29 17:30:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.219498,0
+2025-11-29 17:45:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.330597,0
+2025-11-29 18:00:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.302822,0
+2025-11-29 18:15:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.219498,0
+2025-11-29 18:30:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.136172000000002,0
+2025-11-29 18:45:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.38615,0
+2025-11-29 19:00:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.2194985,0
+2025-11-29 19:15:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.16395,0
+2025-11-29 19:30:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.052847,0
+2025-11-29 19:45:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.052847,0
+2025-11-29 20:00:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,26.997297500000002,0
+2025-11-29 20:15:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.275047,0
+2025-11-29 20:30:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,27.27505,0
+2025-11-29 20:45:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,26.5529,0
+2025-11-29 21:00:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,26.608449,0
+2025-11-29 21:15:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,26.219597,0
+2025-11-29 21:30:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,26.9417485,0
+2025-11-29 21:45:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,26.663998,0
+2025-11-29 22:00:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,26.414025000000002,0
+2025-11-29 22:15:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,22.886597,0
+2025-11-29 22:30:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,23.0532485,0
+2025-11-29 22:45:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,23.2199,0
+2025-11-29 23:00:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,23.27545,0
+2025-11-29 23:15:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,23.331,0
+2025-11-29 23:30:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,23.442097,0
+2025-11-29 23:45:00+00:00,SAT1_CHL_04,Condenser Water Outlet Temperature,23.442097,0
+2025-11-29 00:00:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,11.11,0
+2025-11-29 00:15:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,11.11,0
+2025-11-29 00:30:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,11.11,0
+2025-11-29 00:45:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,11.11,0
+2025-11-29 01:00:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,11.3322,0
+2025-11-29 01:15:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,11.3322,0
+2025-11-29 01:30:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,11.3322,0
+2025-11-29 01:45:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,11.3322,0
+2025-11-29 02:00:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,11.443298,0
+2025-11-29 02:15:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,11.443298,0
+2025-11-29 02:30:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,11.554399,0
+2025-11-29 02:45:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,11.6655,0
+2025-11-29 03:00:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,11.6655,0
+2025-11-29 03:15:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,11.7766,0
+2025-11-29 03:30:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,11.7766,0
+2025-11-29 03:45:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,11.6655,0
+2025-11-29 04:00:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,11.554399,0
+2025-11-29 04:15:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,10.332298,0
+2025-11-29 04:30:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,10.332298,0
+2025-11-29 04:45:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,11.443298,0
+2025-11-29 05:00:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,12.16545,0
+2025-11-29 05:15:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,13.4431,0
+2025-11-29 05:30:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,13.776399,0
+2025-11-29 05:45:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,11.11,0
+2025-11-29 06:00:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,6.277149,0
+2025-11-29 06:15:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.94385,0
+2025-11-29 06:30:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.94385,0
+2025-11-29 06:45:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.94385,0
+2025-11-29 07:00:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.999399,0
+2025-11-29 07:15:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.888299,0
+2025-11-29 07:30:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.94385,0
+2025-11-29 07:45:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,6.0549507,0
+2025-11-29 08:00:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.94385,0
+2025-11-29 08:15:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.94385,0
+2025-11-29 08:30:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.94385,0
+2025-11-29 08:45:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.999399,0
+2025-11-29 09:00:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.888299,0
+2025-11-29 09:15:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.888299,0
+2025-11-29 09:30:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.94385,0
+2025-11-29 09:45:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.94385,0
+2025-11-29 10:00:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,6.166049,0
+2025-11-29 10:15:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,6.1105,0
+2025-11-29 10:30:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,6.3327007,0
+2025-11-29 10:45:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,6.49935,0
+2025-11-29 11:00:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,6.3327007,0
+2025-11-29 11:15:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,6.38825,0
+2025-11-29 11:30:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,6.832649,0
+2025-11-29 11:45:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,6.9992986,0
+2025-11-29 12:00:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,6.277149,0
+2025-11-29 12:15:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,6.49935,0
+2025-11-29 12:30:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,6.443799,0
+2025-11-29 12:45:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,6.3327007,0
+2025-11-29 13:00:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,6.9992986,0
+2025-11-29 13:15:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,7.3881493,0
+2025-11-29 13:30:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,7.4992495,0
+2025-11-29 13:45:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,7.4437003,0
+2025-11-29 14:00:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,7.7769995,0
+2025-11-29 14:15:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,7.6658993,0
+2025-11-29 14:30:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,7.4992495,0
+2025-11-29 14:45:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,7.2214994,0
+2025-11-29 15:00:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,7.3326,0
+2025-11-29 15:15:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,7.3326,0
+2025-11-29 15:30:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,7.4437003,0
+2025-11-29 15:45:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,7.3326,0
+2025-11-29 16:00:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,6.8882003,0
+2025-11-29 16:15:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,6.2216,0
+2025-11-29 16:30:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.94385,0
+2025-11-29 16:45:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.94385,0
+2025-11-29 17:00:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.94385,0
+2025-11-29 17:15:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.94385,0
+2025-11-29 17:30:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.94385,0
+2025-11-29 17:45:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.94385,0
+2025-11-29 18:00:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.94385,0
+2025-11-29 18:15:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.94385,0
+2025-11-29 18:30:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.94385,0
+2025-11-29 18:45:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.94385,0
+2025-11-29 19:00:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.94385,0
+2025-11-29 19:15:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.94385,0
+2025-11-29 19:30:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.94385,0
+2025-11-29 19:45:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.94385,0
+2025-11-29 20:00:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.888299,0
+2025-11-29 20:15:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.999399,0
+2025-11-29 20:30:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.999399,0
+2025-11-29 20:45:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.999399,0
+2025-11-29 21:00:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.888299,0
+2025-11-29 21:15:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.999399,0
+2025-11-29 21:30:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.999399,0
+2025-11-29 21:45:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.999399,0
+2025-11-29 22:00:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,5.94385,0
+2025-11-29 22:15:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,6.443799,0
+2025-11-29 22:30:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,11.165548,0
+2025-11-29 22:45:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,11.2766485,0
+2025-11-29 23:00:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,11.2766485,0
+2025-11-29 23:15:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,11.38775,0
+2025-11-29 23:30:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,11.38775,0
+2025-11-29 23:45:00+00:00,SAT1_CHL_04,Evaporator Water Outlet Temperature,11.49885,0
+2025-11-29 00:00:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 00:15:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 00:30:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 00:45:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 01:00:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 01:15:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 01:30:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 01:45:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 02:00:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 02:15:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 02:30:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 02:45:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 03:00:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 03:15:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 03:30:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 03:45:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 04:00:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 04:15:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 04:30:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 04:45:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 05:00:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 05:15:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 05:30:00+00:00,SAT1_CHL_04,Cooling output,186.48851,0
+2025-11-29 05:45:00+00:00,SAT1_CHL_04,Cooling output,2961.9404,0
+2025-11-29 06:00:00+00:00,SAT1_CHL_04,Cooling output,2864.89755,0
+2025-11-29 06:15:00+00:00,SAT1_CHL_04,Cooling output,2688.0022,0
+2025-11-29 06:30:00+00:00,SAT1_CHL_04,Cooling output,2472.922,0
+2025-11-29 06:45:00+00:00,SAT1_CHL_04,Cooling output,2697.2214,0
+2025-11-29 07:00:00+00:00,SAT1_CHL_04,Cooling output,2837.2430499999996,0
+2025-11-29 07:15:00+00:00,SAT1_CHL_04,Cooling output,2689.736,0
+2025-11-29 07:30:00+00:00,SAT1_CHL_04,Cooling output,2578.3122,0
+2025-11-29 07:45:00+00:00,SAT1_CHL_04,Cooling output,2615.0632,0
+2025-11-29 08:00:00+00:00,SAT1_CHL_04,Cooling output,2749.3986500000005,0
+2025-11-29 08:15:00+00:00,SAT1_CHL_04,Cooling output,2806.0913,0
+2025-11-29 08:30:00+00:00,SAT1_CHL_04,Cooling output,2835.7759,0
+2025-11-29 08:45:00+00:00,SAT1_CHL_04,Cooling output,2839.253,0
+2025-11-29 09:00:00+00:00,SAT1_CHL_04,Cooling output,2713.6398000000004,0
+2025-11-29 09:15:00+00:00,SAT1_CHL_04,Cooling output,2665.2903,0
+2025-11-29 09:30:00+00:00,SAT1_CHL_04,Cooling output,2646.7392,0
+2025-11-29 09:45:00+00:00,SAT1_CHL_04,Cooling output,2764.1335,0
+2025-11-29 10:00:00+00:00,SAT1_CHL_04,Cooling output,2784.5671500000003,0
+2025-11-29 10:15:00+00:00,SAT1_CHL_04,Cooling output,2913.976,0
+2025-11-29 10:30:00+00:00,SAT1_CHL_04,Cooling output,3036.9116,0
+2025-11-29 10:45:00+00:00,SAT1_CHL_04,Cooling output,3012.6995,0
+2025-11-29 11:00:00+00:00,SAT1_CHL_04,Cooling output,3034.4028,0
+2025-11-29 11:15:00+00:00,SAT1_CHL_04,Cooling output,3083.3583999999996,0
+2025-11-29 11:30:00+00:00,SAT1_CHL_04,Cooling output,3011.65865,0
+2025-11-29 11:45:00+00:00,SAT1_CHL_04,Cooling output,3034.0386,0
+2025-11-29 12:00:00+00:00,SAT1_CHL_04,Cooling output,2947.0062,0
+2025-11-29 12:15:00+00:00,SAT1_CHL_04,Cooling output,2940.7024,0
+2025-11-29 12:30:00+00:00,SAT1_CHL_04,Cooling output,2910.5615,0
+2025-11-29 12:45:00+00:00,SAT1_CHL_04,Cooling output,2937.5396,0
+2025-11-29 13:00:00+00:00,SAT1_CHL_04,Cooling output,2984.1795500000003,0
+2025-11-29 13:15:00+00:00,SAT1_CHL_04,Cooling output,3013.1926,0
+2025-11-29 13:30:00+00:00,SAT1_CHL_04,Cooling output,3023.0915499999996,0
+2025-11-29 13:45:00+00:00,SAT1_CHL_04,Cooling output,3015.7783,0
+2025-11-29 14:00:00+00:00,SAT1_CHL_04,Cooling output,2999.0760499999997,0
+2025-11-29 14:15:00+00:00,SAT1_CHL_04,Cooling output,3010.8713000000002,0
+2025-11-29 14:30:00+00:00,SAT1_CHL_04,Cooling output,3011.3259999999996,0
+2025-11-29 14:45:00+00:00,SAT1_CHL_04,Cooling output,3009.0818,0
+2025-11-29 15:00:00+00:00,SAT1_CHL_04,Cooling output,3025.8340000000003,0
+2025-11-29 15:15:00+00:00,SAT1_CHL_04,Cooling output,3005.914,0
+2025-11-29 15:30:00+00:00,SAT1_CHL_04,Cooling output,3037.9601000000002,0
+2025-11-29 15:45:00+00:00,SAT1_CHL_04,Cooling output,3059.3513,0
+2025-11-29 16:00:00+00:00,SAT1_CHL_04,Cooling output,3023.9475,0
+2025-11-29 16:15:00+00:00,SAT1_CHL_04,Cooling output,2982.1286999999998,0
+2025-11-29 16:30:00+00:00,SAT1_CHL_04,Cooling output,2870.48315,0
+2025-11-29 16:45:00+00:00,SAT1_CHL_04,Cooling output,2786.606,0
+2025-11-29 17:00:00+00:00,SAT1_CHL_04,Cooling output,2724.6532,0
+2025-11-29 17:15:00+00:00,SAT1_CHL_04,Cooling output,2753.7234000000003,0
+2025-11-29 17:30:00+00:00,SAT1_CHL_04,Cooling output,2796.39625,0
+2025-11-29 17:45:00+00:00,SAT1_CHL_04,Cooling output,2766.08,0
+2025-11-29 18:00:00+00:00,SAT1_CHL_04,Cooling output,2801.849,0
+2025-11-29 18:15:00+00:00,SAT1_CHL_04,Cooling output,2743.0703,0
+2025-11-29 18:30:00+00:00,SAT1_CHL_04,Cooling output,2787.1539,0
+2025-11-29 18:45:00+00:00,SAT1_CHL_04,Cooling output,2856.2283,0
+2025-11-29 19:00:00+00:00,SAT1_CHL_04,Cooling output,2823.9208999999996,0
+2025-11-29 19:15:00+00:00,SAT1_CHL_04,Cooling output,2814.8547,0
+2025-11-29 19:30:00+00:00,SAT1_CHL_04,Cooling output,2736.4387,0
+2025-11-29 19:45:00+00:00,SAT1_CHL_04,Cooling output,2658.52,0
+2025-11-29 20:00:00+00:00,SAT1_CHL_04,Cooling output,2675.995,0
+2025-11-29 20:15:00+00:00,SAT1_CHL_04,Cooling output,2664.7485,0
+2025-11-29 20:30:00+00:00,SAT1_CHL_04,Cooling output,2688.5302500000003,0
+2025-11-29 20:45:00+00:00,SAT1_CHL_04,Cooling output,2586.3647,0
+2025-11-29 21:00:00+00:00,SAT1_CHL_04,Cooling output,2466.45365,0
+2025-11-29 21:15:00+00:00,SAT1_CHL_04,Cooling output,2468.5,0
+2025-11-29 21:30:00+00:00,SAT1_CHL_04,Cooling output,2537.44445,0
+2025-11-29 21:45:00+00:00,SAT1_CHL_04,Cooling output,2542.282,0
+2025-11-29 22:00:00+00:00,SAT1_CHL_04,Cooling output,2302.2465500000003,0
+2025-11-29 22:15:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 22:30:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 22:45:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 23:00:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 23:15:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 23:30:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 23:45:00+00:00,SAT1_CHL_04,Cooling output,0.0,0
+2025-11-29 00:00:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 00:15:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 00:30:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 00:45:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 01:00:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 01:15:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 01:30:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 01:45:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 02:00:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 02:15:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 02:30:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 02:45:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 03:00:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 03:15:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 03:30:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 03:45:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 04:00:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 04:15:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 04:30:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 04:45:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 05:00:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 05:15:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 05:30:00+00:00,SAT1_CHL_04,Coefficient Of Performance,5.286767981818182,0
+2025-11-29 05:45:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.143363138888889,0
+2025-11-29 06:00:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.921684647058823,0
+2025-11-29 06:15:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.667282294117646,0
+2025-11-29 06:30:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.113959,0
+2025-11-29 06:45:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.4319021,0
+2025-11-29 07:00:00+00:00,SAT1_CHL_04,Coefficient Of Performance,16.251979,0
+2025-11-29 07:15:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.632815125,0
+2025-11-29 07:30:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.32727275,0
+2025-11-29 07:45:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.32725225,0
+2025-11-29 08:00:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.4609939,0
+2025-11-29 08:15:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.748185433333333,0
+2025-11-29 08:30:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.750753843750001,0
+2025-11-29 08:45:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.471336863636365,0
+2025-11-29 09:00:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.375620566666667,0
+2025-11-29 09:15:00+00:00,SAT1_CHL_04,Coefficient Of Performance,14.991367088235293,0
+2025-11-29 09:30:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.3411984375,0
+2025-11-29 09:45:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.506243617647058,0
+2025-11-29 10:00:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.495605966666666,0
+2025-11-29 10:15:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.900571187499999,0
+2025-11-29 10:30:00+00:00,SAT1_CHL_04,Coefficient Of Performance,16.019303222222224,0
+2025-11-29 10:45:00+00:00,SAT1_CHL_04,Coefficient Of Performance,16.099222666666666,0
+2025-11-29 11:00:00+00:00,SAT1_CHL_04,Coefficient Of Performance,16.1015971,0
+2025-11-29 11:15:00+00:00,SAT1_CHL_04,Coefficient Of Performance,16.360536133333333,0
+2025-11-29 11:30:00+00:00,SAT1_CHL_04,Coefficient Of Performance,16.212023,0
+2025-11-29 11:45:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.920300583333333,0
+2025-11-29 12:00:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.74902746875,0
+2025-11-29 12:15:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.94707207142857,0
+2025-11-29 12:30:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.878074,0
+2025-11-29 12:45:00+00:00,SAT1_CHL_04,Coefficient Of Performance,16.255403631578947,0
+2025-11-29 13:00:00+00:00,SAT1_CHL_04,Coefficient Of Performance,16.353263125,0
+2025-11-29 13:15:00+00:00,SAT1_CHL_04,Coefficient Of Performance,16.263055833333333,0
+2025-11-29 13:30:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.9852232,0
+2025-11-29 13:45:00+00:00,SAT1_CHL_04,Coefficient Of Performance,16.02922261111111,0
+2025-11-29 14:00:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.982639066666668,0
+2025-11-29 14:15:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.86690111764706,0
+2025-11-29 14:30:00+00:00,SAT1_CHL_04,Coefficient Of Performance,16.017036736842105,0
+2025-11-29 14:45:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.933059444444446,0
+2025-11-29 15:00:00+00:00,SAT1_CHL_04,Coefficient Of Performance,16.17287723529412,0
+2025-11-29 15:15:00+00:00,SAT1_CHL_04,Coefficient Of Performance,16.129841125,0
+2025-11-29 15:30:00+00:00,SAT1_CHL_04,Coefficient Of Performance,16.344365470588237,0
+2025-11-29 15:45:00+00:00,SAT1_CHL_04,Coefficient Of Performance,16.252321733333336,0
+2025-11-29 16:00:00+00:00,SAT1_CHL_04,Coefficient Of Performance,16.24944573333333,0
+2025-11-29 16:15:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.896447125,0
+2025-11-29 16:30:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.847330315789476,0
+2025-11-29 16:45:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.530333766666667,0
+2025-11-29 17:00:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.4389815,0
+2025-11-29 17:15:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.51950109375,0
+2025-11-29 17:30:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.776812647058826,0
+2025-11-29 17:45:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.668854733333331,0
+2025-11-29 18:00:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.285809694444445,0
+2025-11-29 18:15:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.325903911764707,0
+2025-11-29 18:30:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.455901944444443,0
+2025-11-29 18:45:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.46954809375,0
+2025-11-29 19:00:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.4864291875,0
+2025-11-29 19:15:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.398970411764704,0
+2025-11-29 19:30:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.304928944444445,0
+2025-11-29 19:45:00+00:00,SAT1_CHL_04,Coefficient Of Performance,14.955390666666666,0
+2025-11-29 20:00:00+00:00,SAT1_CHL_04,Coefficient Of Performance,14.807465535714286,0
+2025-11-29 20:15:00+00:00,SAT1_CHL_04,Coefficient Of Performance,14.836577466666666,0
+2025-11-29 20:30:00+00:00,SAT1_CHL_04,Coefficient Of Performance,15.032544214285716,0
+2025-11-29 20:45:00+00:00,SAT1_CHL_04,Coefficient Of Performance,14.499341166666666,0
+2025-11-29 21:00:00+00:00,SAT1_CHL_04,Coefficient Of Performance,14.062351,0
+2025-11-29 21:15:00+00:00,SAT1_CHL_04,Coefficient Of Performance,14.635557333333333,0
+2025-11-29 21:30:00+00:00,SAT1_CHL_04,Coefficient Of Performance,14.642841071428572,0
+2025-11-29 21:45:00+00:00,SAT1_CHL_04,Coefficient Of Performance,14.43403934375,0
+2025-11-29 22:00:00+00:00,SAT1_CHL_04,Coefficient Of Performance,13.087498264705882,0
+2025-11-29 22:15:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 22:30:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 22:45:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 23:00:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 23:15:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 23:30:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 23:45:00+00:00,SAT1_CHL_04,Coefficient Of Performance,0.0,0
+2025-11-29 00:00:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.6643985,0
+2025-11-29 00:15:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.71995,0
+2025-11-29 00:30:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.71995,0
+2025-11-29 00:45:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.71995,0
+2025-11-29 01:00:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.7754985,0
+2025-11-29 01:15:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.831047,0
+2025-11-29 01:30:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.831047,0
+2025-11-29 01:45:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.831047,0
+2025-11-29 02:00:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,21.9422485,0
+2025-11-29 02:15:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,20.72015,0
+2025-11-29 02:30:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,20.7757,0
+2025-11-29 02:45:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,20.83125,0
+2025-11-29 03:00:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,20.83125,0
+2025-11-29 03:15:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,20.83125,0
+2025-11-29 03:30:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,20.83125,0
+2025-11-29 03:45:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,20.942347,0
+2025-11-29 04:00:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,20.942347,0
+2025-11-29 04:15:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,20.942347,0
+2025-11-29 04:30:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,21.05345,0
+2025-11-29 04:45:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,21.05345,0
+2025-11-29 05:00:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,21.164549,0
+2025-11-29 05:15:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,21.164549,0
+2025-11-29 05:30:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,21.5533995,0
+2025-11-29 05:45:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,23.27545,0
+2025-11-29 06:00:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.997697000000002,0
+2025-11-29 06:15:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.831047,0
+2025-11-29 06:30:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.71995,0
+2025-11-29 06:45:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.331097,0
+2025-11-29 07:00:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,23.053248500000002,0
+2025-11-29 07:15:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.94215,0
+2025-11-29 07:30:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.94215,0
+2025-11-29 07:45:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.831047,0
+2025-11-29 08:00:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.997700000000002,0
+2025-11-29 08:15:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.94215,0
+2025-11-29 08:30:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.94215,0
+2025-11-29 08:45:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.94215,0
+2025-11-29 09:00:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.608846999999997,0
+2025-11-29 09:15:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.886597,0
+2025-11-29 09:30:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.9421485,0
+2025-11-29 09:45:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.9977,0
+2025-11-29 10:00:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.969925,0
+2025-11-29 10:15:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.94215,0
+2025-11-29 10:30:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,23.1087985,0
+2025-11-29 10:45:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,23.05325,0
+2025-11-29 11:00:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.997700000000002,0
+2025-11-29 11:15:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,23.27545,0
+2025-11-29 11:30:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,23.83095,0
+2025-11-29 11:45:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,24.275347,0
+2025-11-29 12:00:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,24.2753485,0
+2025-11-29 12:15:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,24.8864,0
+2025-11-29 12:30:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,25.1641485,0
+2025-11-29 12:45:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,25.053047,0
+2025-11-29 13:00:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,24.5531,0
+2025-11-29 13:15:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,24.71975,0
+2025-11-29 13:30:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,24.8586235,0
+2025-11-29 13:45:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,25.053047,0
+2025-11-29 14:00:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,24.8586235,0
+2025-11-29 14:15:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,24.9975,0
+2025-11-29 14:30:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,25.108597,0
+2025-11-29 14:45:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,24.9975,0
+2025-11-29 15:00:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,24.775298499999998,0
+2025-11-29 15:15:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,24.442,0
+2025-11-29 15:30:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,24.2197985,0
+2025-11-29 15:45:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,23.442097,0
+2025-11-29 16:00:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.997697000000002,0
+2025-11-29 16:15:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.71995,0
+2025-11-29 16:30:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.7754985,0
+2025-11-29 16:45:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.608847,0
+2025-11-29 17:00:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.7754985,0
+2025-11-29 17:15:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.49775,0
+2025-11-29 17:30:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.9977,0
+2025-11-29 17:45:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.886597,0
+2025-11-29 18:00:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.9421485,0
+2025-11-29 18:15:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.886597,0
+2025-11-29 18:30:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.8310485,0
+2025-11-29 18:45:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.94215,0
+2025-11-29 19:00:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.831047,0
+2025-11-29 19:15:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.71995,0
+2025-11-29 19:30:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.7754985,0
+2025-11-29 19:45:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.831047,0
+2025-11-29 20:00:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.858825000000003,0
+2025-11-29 20:15:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,23.164347,0
+2025-11-29 20:30:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,23.053248500000002,0
+2025-11-29 20:45:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.553297,0
+2025-11-29 21:00:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.7755,0
+2025-11-29 21:15:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.4422,0
+2025-11-29 21:30:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.997697,0
+2025-11-29 21:45:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.6644,0
+2025-11-29 22:00:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.7755,0
+2025-11-29 22:15:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.6644,0
+2025-11-29 22:30:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.7755,0
+2025-11-29 22:45:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.7755,0
+2025-11-29 23:00:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.7755,0
+2025-11-29 23:15:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.7755,0
+2025-11-29 23:30:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.8310485,0
+2025-11-29 23:45:00+00:00,SAT1_CHL_04,Condenser Water Inlet Temperature,22.886597,0
+2025-11-29 00:00:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.26641652,0
+2025-11-29 00:15:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.26641652,0
+2025-11-29 00:30:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.26641652,0
+2025-11-29 00:45:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.26641652,0
+2025-11-29 01:00:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.26641652,0
+2025-11-29 01:15:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.26641652,0
+2025-11-29 01:30:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.26641652,0
+2025-11-29 01:45:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.26641652,0
+2025-11-29 02:00:00+00:00,SAT1_CHL_04,Condenser Water Flow,44.938261739999994,0
+2025-11-29 02:15:00+00:00,SAT1_CHL_04,Condenser Water Flow,90.14294,0
+2025-11-29 02:30:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.38868418,0
+2025-11-29 02:45:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.38868418,0
+2025-11-29 03:00:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.38868418,0
+2025-11-29 03:15:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.38868418,0
+2025-11-29 03:30:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.38868418,0
+2025-11-29 03:45:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.38868418,0
+2025-11-29 04:00:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.38868418,0
+2025-11-29 04:15:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.38868418,0
+2025-11-29 04:30:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.38868418,0
+2025-11-29 04:45:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.38868418,0
+2025-11-29 05:00:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.38868418,0
+2025-11-29 05:15:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.38868418,0
+2025-11-29 05:30:00+00:00,SAT1_CHL_04,Condenser Water Flow,90.51521290999999,0
+2025-11-29 05:45:00+00:00,SAT1_CHL_04,Condenser Water Flow,183.73314,0
+2025-11-29 06:00:00+00:00,SAT1_CHL_04,Condenser Water Flow,185.00558,0
+2025-11-29 06:15:00+00:00,SAT1_CHL_04,Condenser Water Flow,185.00558,0
+2025-11-29 06:30:00+00:00,SAT1_CHL_04,Condenser Water Flow,185.00558,0
+2025-11-29 06:45:00+00:00,SAT1_CHL_04,Condenser Water Flow,185.29257,0
+2025-11-29 07:00:00+00:00,SAT1_CHL_04,Condenser Water Flow,185.29257,0
+2025-11-29 07:15:00+00:00,SAT1_CHL_04,Condenser Water Flow,185.29257,0
+2025-11-29 07:30:00+00:00,SAT1_CHL_04,Condenser Water Flow,185.29257,0
+2025-11-29 07:45:00+00:00,SAT1_CHL_04,Condenser Water Flow,185.29257,0
+2025-11-29 08:00:00+00:00,SAT1_CHL_04,Condenser Water Flow,185.29257,0
+2025-11-29 08:15:00+00:00,SAT1_CHL_04,Condenser Water Flow,185.29257,0
+2025-11-29 08:30:00+00:00,SAT1_CHL_04,Condenser Water Flow,185.29257,0
+2025-11-29 08:45:00+00:00,SAT1_CHL_04,Condenser Water Flow,185.29257,0
+2025-11-29 09:00:00+00:00,SAT1_CHL_04,Condenser Water Flow,185.29257,0
+2025-11-29 09:15:00+00:00,SAT1_CHL_04,Condenser Water Flow,185.29257,0
+2025-11-29 09:30:00+00:00,SAT1_CHL_04,Condenser Water Flow,185.29257,0
+2025-11-29 09:45:00+00:00,SAT1_CHL_04,Condenser Water Flow,185.29257,0
+2025-11-29 10:00:00+00:00,SAT1_CHL_04,Condenser Water Flow,183.83769,0
+2025-11-29 10:15:00+00:00,SAT1_CHL_04,Condenser Water Flow,184.61153,0
+2025-11-29 10:30:00+00:00,SAT1_CHL_04,Condenser Water Flow,184.61153,0
+2025-11-29 10:45:00+00:00,SAT1_CHL_04,Condenser Water Flow,184.61153,0
+2025-11-29 11:00:00+00:00,SAT1_CHL_04,Condenser Water Flow,184.61153,0
+2025-11-29 11:15:00+00:00,SAT1_CHL_04,Condenser Water Flow,184.61153,0
+2025-11-29 11:30:00+00:00,SAT1_CHL_04,Condenser Water Flow,186.97439,0
+2025-11-29 11:45:00+00:00,SAT1_CHL_04,Condenser Water Flow,185.36507,0
+2025-11-29 12:00:00+00:00,SAT1_CHL_04,Condenser Water Flow,148.293455,0
+2025-11-29 12:15:00+00:00,SAT1_CHL_04,Condenser Water Flow,143.54848,0
+2025-11-29 12:30:00+00:00,SAT1_CHL_04,Condenser Water Flow,140.671295,0
+2025-11-29 12:45:00+00:00,SAT1_CHL_04,Condenser Water Flow,184.9012,0
+2025-11-29 13:00:00+00:00,SAT1_CHL_04,Condenser Water Flow,177.14267,0
+2025-11-29 13:15:00+00:00,SAT1_CHL_04,Condenser Water Flow,168.97641,0
+2025-11-29 13:30:00+00:00,SAT1_CHL_04,Condenser Water Flow,182.699745,0
+2025-11-29 13:45:00+00:00,SAT1_CHL_04,Condenser Water Flow,157.43935,0
+2025-11-29 14:00:00+00:00,SAT1_CHL_04,Condenser Water Flow,176.68882,0
+2025-11-29 14:15:00+00:00,SAT1_CHL_04,Condenser Water Flow,172.21635,0
+2025-11-29 14:30:00+00:00,SAT1_CHL_04,Condenser Water Flow,160.00315,0
+2025-11-29 14:45:00+00:00,SAT1_CHL_04,Condenser Water Flow,179.58017,0
+2025-11-29 15:00:00+00:00,SAT1_CHL_04,Condenser Water Flow,171.380685,0
+2025-11-29 15:15:00+00:00,SAT1_CHL_04,Condenser Water Flow,170.63069,0
+2025-11-29 15:30:00+00:00,SAT1_CHL_04,Condenser Water Flow,163.587905,0
+2025-11-29 15:45:00+00:00,SAT1_CHL_04,Condenser Water Flow,166.84497,0
+2025-11-29 16:00:00+00:00,SAT1_CHL_04,Condenser Water Flow,163.179,0
+2025-11-29 16:15:00+00:00,SAT1_CHL_04,Condenser Water Flow,167.46194,0
+2025-11-29 16:30:00+00:00,SAT1_CHL_04,Condenser Water Flow,175.202905,0
+2025-11-29 16:45:00+00:00,SAT1_CHL_04,Condenser Water Flow,178.9235,0
+2025-11-29 17:00:00+00:00,SAT1_CHL_04,Condenser Water Flow,185.91037999999998,0
+2025-11-29 17:15:00+00:00,SAT1_CHL_04,Condenser Water Flow,183.98456,0
+2025-11-29 17:30:00+00:00,SAT1_CHL_04,Condenser Water Flow,183.98456,0
+2025-11-29 17:45:00+00:00,SAT1_CHL_04,Condenser Water Flow,183.98456,0
+2025-11-29 18:00:00+00:00,SAT1_CHL_04,Condenser Water Flow,183.98456,0
+2025-11-29 18:15:00+00:00,SAT1_CHL_04,Condenser Water Flow,183.98456,0
+2025-11-29 18:30:00+00:00,SAT1_CHL_04,Condenser Water Flow,183.98456,0
+2025-11-29 18:45:00+00:00,SAT1_CHL_04,Condenser Water Flow,183.98456,0
+2025-11-29 19:00:00+00:00,SAT1_CHL_04,Condenser Water Flow,183.98456,0
+2025-11-29 19:15:00+00:00,SAT1_CHL_04,Condenser Water Flow,183.98456,0
+2025-11-29 19:30:00+00:00,SAT1_CHL_04,Condenser Water Flow,183.98456,0
+2025-11-29 19:45:00+00:00,SAT1_CHL_04,Condenser Water Flow,183.98456,0
+2025-11-29 20:00:00+00:00,SAT1_CHL_04,Condenser Water Flow,183.98456,0
+2025-11-29 20:15:00+00:00,SAT1_CHL_04,Condenser Water Flow,183.98456,0
+2025-11-29 20:30:00+00:00,SAT1_CHL_04,Condenser Water Flow,183.98456,0
+2025-11-29 20:45:00+00:00,SAT1_CHL_04,Condenser Water Flow,183.98456,0
+2025-11-29 21:00:00+00:00,SAT1_CHL_04,Condenser Water Flow,183.98456,0
+2025-11-29 21:15:00+00:00,SAT1_CHL_04,Condenser Water Flow,187.17722,0
+2025-11-29 21:30:00+00:00,SAT1_CHL_04,Condenser Water Flow,185.07596,0
+2025-11-29 21:45:00+00:00,SAT1_CHL_04,Condenser Water Flow,185.07596,0
+2025-11-29 22:00:00+00:00,SAT1_CHL_04,Condenser Water Flow,185.07596,0
+2025-11-29 22:15:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.24845752,0
+2025-11-29 22:30:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.24845752,0
+2025-11-29 22:45:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.24845752,0
+2025-11-29 23:00:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.24845752,0
+2025-11-29 23:15:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.24845752,0
+2025-11-29 23:30:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.24845752,0
+2025-11-29 23:45:00+00:00,SAT1_CHL_04,Condenser Water Flow,-0.24845752,0

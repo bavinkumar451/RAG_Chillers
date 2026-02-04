@@ -1,0 +1,25 @@
+timestamp,asset_code,tag_name,tag_value,threshold_status
+2025-10-19 22:30:00+00:00,SAT1_CHL_02,Coefficient Of Performance,9.144197940000002,0
+2025-10-19 22:45:00+00:00,SAT1_CHL_02,Coefficient Of Performance,9.25125742,0
+2025-10-19 23:00:00+00:00,SAT1_CHL_02,Coefficient Of Performance,9.11510658,0
+2025-10-19 23:15:00+00:00,SAT1_CHL_02,Coefficient Of Performance,8.96568918,0
+2025-10-19 23:30:00+00:00,SAT1_CHL_02,Coefficient Of Performance,9.2394619,0
+2025-10-19 23:45:00+00:00,SAT1_CHL_02,Coefficient Of Performance,9.19581795,0
+2025-10-19 22:30:00+00:00,SAT1_CHL_02,Average Current,0.0,0
+2025-10-19 22:45:00+00:00,SAT1_CHL_02,Average Current,0.0,0
+2025-10-19 23:00:00+00:00,SAT1_CHL_02,Average Current,0.0,0
+2025-10-19 23:15:00+00:00,SAT1_CHL_02,Average Current,0.0,0
+2025-10-19 23:30:00+00:00,SAT1_CHL_02,Average Current,0.0,0
+2025-10-19 23:45:00+00:00,SAT1_CHL_02,Average Current,0.0,0
+2025-10-19 22:30:00+00:00,SAT1_CHL_02,Chilled Water Temperature Setpoint,6.0,0
+2025-10-19 22:45:00+00:00,SAT1_CHL_02,Chilled Water Temperature Setpoint,6.0,0
+2025-10-19 23:00:00+00:00,SAT1_CHL_02,Chilled Water Temperature Setpoint,6.0,0
+2025-10-19 23:15:00+00:00,SAT1_CHL_02,Chilled Water Temperature Setpoint,6.0,0
+2025-10-19 23:30:00+00:00,SAT1_CHL_02,Chilled Water Temperature Setpoint,6.0,0
+2025-10-19 23:45:00+00:00,SAT1_CHL_02,Chilled Water Temperature Setpoint,6.0,0
+2025-10-19 22:30:00+00:00,SAT1_CHL_02,Chilled Water Flow,123.406708,0
+2025-10-19 22:45:00+00:00,SAT1_CHL_02,Chilled Water Flow,123.406708,0
+2025-10-19 23:00:00+00:00,SAT1_CHL_02,Chilled Water Flow,123.406708,0
+2025-10-19 23:15:00+00:00,SAT1_CHL_02,Chilled Water Flow,123.406708,0
+2025-10-19 23:30:00+00:00,SAT1_CHL_02,Chilled Water Flow,123.406708,0
+2025-10-19 23:45:00+00:00,SAT1_CHL_02,Chilled Water Flow,123.406708,0

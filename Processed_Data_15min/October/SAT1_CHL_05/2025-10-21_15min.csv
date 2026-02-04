@@ -1,0 +1,25 @@
+timestamp,asset_code,tag_name,tag_value,threshold_status
+2025-10-21 22:30:00+00:00,SAT1_CHL_05,Condenser Water Inlet Temperature,21.6200008,0.0
+2025-10-21 22:45:00+00:00,SAT1_CHL_05,Condenser Water Inlet Temperature,21.6200008,0.0
+2025-10-21 22:30:00+00:00,SAT1_CHL_05,Condenser Water Flow,-0.237440005,0.0
+2025-10-21 22:45:00+00:00,SAT1_CHL_05,Condenser Water Flow,-0.237440005,0.0
+2025-10-21 23:30:00+00:00,SAT1_CHL_05,Condenser Water Flow,-0.237440005,0.0
+2025-10-21 22:30:00+00:00,SAT1_CHL_05,Coefficient Of Performance,0.0,0.0
+2025-10-21 22:45:00+00:00,SAT1_CHL_05,Coefficient Of Performance,0.0,0.0
+2025-10-21 23:30:00+00:00,SAT1_CHL_05,Coefficient Of Performance,0.0,0.0
+2025-10-21 23:45:00+00:00,SAT1_CHL_05,Coefficient Of Performance,0.0,0.0
+2025-10-21 22:30:00+00:00,SAT1_CHL_05,Condenser Water Outlet Temperature,22.7700005,0.0
+2025-10-21 22:45:00+00:00,SAT1_CHL_05,Condenser Water Outlet Temperature,22.7700005,0.0
+2025-10-21 23:30:00+00:00,SAT1_CHL_05,Condenser Water Outlet Temperature,22.7700005,0.0
+2025-10-21 22:30:00+00:00,SAT1_CHL_05,Active Power,0.0,0.0
+2025-10-21 22:45:00+00:00,SAT1_CHL_05,Active Power,0.0,0.0
+2025-10-21 23:00:00+00:00,SAT1_CHL_05,Active Power,0.0,0.0
+2025-10-21 23:30:00+00:00,SAT1_CHL_05,Active Power,0.0,0.0
+2025-10-21 23:45:00+00:00,SAT1_CHL_05,Active Power,0.0,0.0
+2025-10-21 22:45:00+00:00,SAT1_CHL_05,Chilled Water Flow,1.45796001,0.0
+2025-10-21 23:00:00+00:00,SAT1_CHL_05,Chilled Water Flow,1.45796001,0.0
+2025-10-21 23:15:00+00:00,SAT1_CHL_05,Chilled Water Flow,1.45796001,0.0
+2025-10-21 23:30:00+00:00,SAT1_CHL_05,Chilled Water Flow,1.45796001,0.0
+2025-10-21 23:45:00+00:00,SAT1_CHL_05,Chilled Water Flow,1.45796001,0.0
+2025-10-21 22:45:00+00:00,SAT1_CHL_05,Evaporator Water Inlet Temperature,12.1199999,0.0
+2025-10-21 23:30:00+00:00,SAT1_CHL_05,Evaporator Water Inlet Temperature,11.9099998,0.0

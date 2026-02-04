@@ -1,0 +1,43 @@
+timestamp,asset_code,tag_name,tag_value,threshold_status
+2025-10-18 22:30:00+00:00,SAT1_CHL_1A,Coefficient Of Performance,0.0,0.0
+2025-10-18 22:45:00+00:00,SAT1_CHL_1A,Coefficient Of Performance,0.0,0.0
+2025-10-18 23:00:00+00:00,SAT1_CHL_1A,Coefficient Of Performance,0.0,0.0
+2025-10-18 23:15:00+00:00,SAT1_CHL_1A,Coefficient Of Performance,0.0,0.0
+2025-10-18 23:30:00+00:00,SAT1_CHL_1A,Coefficient Of Performance,0.0,0.0
+2025-10-18 23:45:00+00:00,SAT1_CHL_1A,Coefficient Of Performance,0.0,0.0
+2025-10-18 22:30:00+00:00,SAT1_CHL_1A,Active Power,0.0,0.0
+2025-10-18 22:45:00+00:00,SAT1_CHL_1A,Active Power,0.0,0.0
+2025-10-18 23:00:00+00:00,SAT1_CHL_1A,Active Power,0.0,0.0
+2025-10-18 23:15:00+00:00,SAT1_CHL_1A,Active Power,0.0,0.0
+2025-10-18 23:30:00+00:00,SAT1_CHL_1A,Active Power,0.0,0.0
+2025-10-18 23:45:00+00:00,SAT1_CHL_1A,Active Power,0.0,0.0
+2025-10-18 22:30:00+00:00,SAT1_CHL_1A,Condenser Water Inlet Temperature,22.1111126,0.0
+2025-10-18 22:45:00+00:00,SAT1_CHL_1A,Condenser Water Inlet Temperature,22.1111126,0.0
+2025-10-18 23:15:00+00:00,SAT1_CHL_1A,Condenser Water Inlet Temperature,22.1111126,0.0
+2025-10-18 23:45:00+00:00,SAT1_CHL_1A,Condenser Water Inlet Temperature,22.1111126,0.0
+2025-10-18 22:30:00+00:00,SAT1_CHL_1A,Evaporator Water Outlet Temperature,10.7222223,0.0
+2025-10-18 22:45:00+00:00,SAT1_CHL_1A,Evaporator Water Outlet Temperature,10.3888893,0.0
+2025-10-18 23:00:00+00:00,SAT1_CHL_1A,Evaporator Water Outlet Temperature,10.333333,0.0
+2025-10-18 23:15:00+00:00,SAT1_CHL_1A,Evaporator Water Outlet Temperature,10.500001,0.0
+2025-10-18 23:45:00+00:00,SAT1_CHL_1A,Evaporator Water Outlet Temperature,10.2222233,0.0
+2025-10-18 22:30:00+00:00,SAT1_CHL_1A,Condenser Water Outlet Temperature,22.9444466,0.0
+2025-10-18 22:45:00+00:00,SAT1_CHL_1A,Condenser Water Outlet Temperature,22.9444466,0.0
+2025-10-18 23:00:00+00:00,SAT1_CHL_1A,Condenser Water Outlet Temperature,22.9444466,0.0
+2025-10-18 23:15:00+00:00,SAT1_CHL_1A,Condenser Water Outlet Temperature,22.9444466,0.0
+2025-10-18 23:30:00+00:00,SAT1_CHL_1A,Condenser Water Outlet Temperature,22.9444466,0.0
+2025-10-18 22:30:00+00:00,SAT1_CHL_1A,Chilled Water Flow,0.132906005,0.0
+2025-10-18 22:45:00+00:00,SAT1_CHL_1A,Chilled Water Flow,0.132906005,0.0
+2025-10-18 23:00:00+00:00,SAT1_CHL_1A,Chilled Water Flow,0.132906005,0.0
+2025-10-18 23:15:00+00:00,SAT1_CHL_1A,Chilled Water Flow,0.132906005,0.0
+2025-10-18 23:30:00+00:00,SAT1_CHL_1A,Chilled Water Flow,0.132906005,0.0
+2025-10-18 23:45:00+00:00,SAT1_CHL_1A,Chilled Water Flow,0.132906005,0.0
+2025-10-18 22:45:00+00:00,SAT1_CHL_1A,Condenser Water Flow,0.300013989,0.0
+2025-10-18 23:00:00+00:00,SAT1_CHL_1A,Condenser Water Flow,0.300013989,0.0
+2025-10-18 23:15:00+00:00,SAT1_CHL_1A,Condenser Water Flow,0.300013989,0.0
+2025-10-18 23:30:00+00:00,SAT1_CHL_1A,Condenser Water Flow,0.300013989,0.0
+2025-10-18 23:45:00+00:00,SAT1_CHL_1A,Condenser Water Flow,0.300013989,0.0
+2025-10-18 22:45:00+00:00,SAT1_CHL_1A,Evaporator Water Inlet Temperature,12.8888893,0.0
+2025-10-18 23:00:00+00:00,SAT1_CHL_1A,Evaporator Water Inlet Temperature,12.8888893,0.0
+2025-10-18 23:15:00+00:00,SAT1_CHL_1A,Evaporator Water Inlet Temperature,12.8888893,0.0
+2025-10-18 23:30:00+00:00,SAT1_CHL_1A,Evaporator Water Inlet Temperature,12.8888893,0.0
+2025-10-18 23:45:00+00:00,SAT1_CHL_1A,Evaporator Water Inlet Temperature,12.8888893,0.0

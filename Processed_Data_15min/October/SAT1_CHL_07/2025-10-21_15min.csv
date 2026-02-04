@@ -1,0 +1,28 @@
+timestamp,asset_code,tag_name,tag_value,threshold_status
+2025-10-21 22:30:00+00:00,SAT1_CHL_07,Active Power,0.0,0.0
+2025-10-21 22:45:00+00:00,SAT1_CHL_07,Active Power,0.0,0.0
+2025-10-21 23:00:00+00:00,SAT1_CHL_07,Active Power,0.0,0.0
+2025-10-21 23:30:00+00:00,SAT1_CHL_07,Active Power,0.0,0.0
+2025-10-21 23:45:00+00:00,SAT1_CHL_07,Active Power,0.0,0.0
+2025-10-21 22:30:00+00:00,SAT1_CHL_07,Condenser Water Outlet Temperature,25.333334,0.0
+2025-10-21 22:45:00+00:00,SAT1_CHL_07,Condenser Water Outlet Temperature,25.333334,0.0
+2025-10-21 22:30:00+00:00,SAT1_CHL_07,Condenser Water Inlet Temperature,24.7222233,0.0
+2025-10-21 22:45:00+00:00,SAT1_CHL_07,Condenser Water Inlet Temperature,24.7222233,0.0
+2025-10-21 23:30:00+00:00,SAT1_CHL_07,Condenser Water Inlet Temperature,24.7222233,0.0
+2025-10-21 23:45:00+00:00,SAT1_CHL_07,Condenser Water Inlet Temperature,24.6111126,0.0
+2025-10-21 22:30:00+00:00,SAT1_CHL_07,Coefficient Of Performance,0.0,0.0
+2025-10-21 22:45:00+00:00,SAT1_CHL_07,Coefficient Of Performance,0.0,0.0
+2025-10-21 23:00:00+00:00,SAT1_CHL_07,Coefficient Of Performance,0.0,0.0
+2025-10-21 23:30:00+00:00,SAT1_CHL_07,Coefficient Of Performance,0.0,0.0
+2025-10-21 23:45:00+00:00,SAT1_CHL_07,Coefficient Of Performance,0.0,0.0
+2025-10-21 22:30:00+00:00,SAT1_CHL_07,Evaporator Water Inlet Temperature,11.4444437,0.0
+2025-10-21 23:00:00+00:00,SAT1_CHL_07,Evaporator Water Inlet Temperature,11.3333349,0.0
+2025-10-21 23:30:00+00:00,SAT1_CHL_07,Evaporator Water Inlet Temperature,11.2222233,0.0
+2025-10-21 22:30:00+00:00,SAT1_CHL_07,Chilled Water Flow,0.399691999,0.0
+2025-10-21 22:45:00+00:00,SAT1_CHL_07,Chilled Water Flow,0.399691999,0.0
+2025-10-21 23:00:00+00:00,SAT1_CHL_07,Chilled Water Flow,0.399691999,0.0
+2025-10-21 23:15:00+00:00,SAT1_CHL_07,Chilled Water Flow,0.399691999,0.0
+2025-10-21 23:30:00+00:00,SAT1_CHL_07,Chilled Water Flow,0.399691999,0.0
+2025-10-21 23:45:00+00:00,SAT1_CHL_07,Chilled Water Flow,0.399691999,0.0
+2025-10-21 22:45:00+00:00,SAT1_CHL_07,Condenser Water Flow,-0.36796999,0.0
+2025-10-21 23:45:00+00:00,SAT1_CHL_07,Condenser Water Flow,-0.36796999,0.0
